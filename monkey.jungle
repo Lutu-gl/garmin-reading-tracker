@@ -1,0 +1,6 @@
+# Reading Tracker – Connect IQ build
+# The SDK default jungle is applied first; this file sets the project manifest.
+# Build: monkeyc -f monkey.jungle -o bin/ReadingTracker.prg -d fr255m
+# (Optional) Add -y path/to/developer_key.der for device deployment.
+
+project.manifest = manifest.xml

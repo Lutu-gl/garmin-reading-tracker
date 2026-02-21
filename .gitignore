@@ -1,0 +1,21 @@
+# Environment and generated config (contain secrets – NEVER commit these)
+.env
+.env.local
+.env.*.local
+source/ApiConfig.mc
+
+# Garmin developer key (never commit)
+developer_key
+developer_key.der
+*.der
+
+# Build output (if you build from repo root)
+bin/
+*.prg
+*.iq
+
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+*.swo
